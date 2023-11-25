@@ -23,6 +23,8 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 2. 中に `AtsEx` フォルダ (ショートカット) があるので、それも開きます  
   (`AtsEx` ショートカットがなければ、AtsEXの導入ができていない可能性があります)
 3. `Resources` フォルダの中に `Extensions` フォルダがあるので、そこに `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
+4. 貼り付けた `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` について、プロパティを開いて「ブロックの解除」を選択してください。  
+   ブロック解除の詳細は、こちらのサイトをご覧ください -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
 ## 3. BVE起動
 
@@ -57,4 +59,8 @@ TRViSが起動すると、接続先の確認と、ファイルサイズの確認
 
 ## よくある質問
 
-準備中
+### ファイルまたはアセンブリ...依存関係の1つを読み込めませんでした。操作はサポートされません...
+
+DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps`) のブロック解除をお願いします 🙇 
+こちらのサイトが参考になります→ https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
+
