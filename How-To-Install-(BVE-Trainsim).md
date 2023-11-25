@@ -22,9 +22,12 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 1. BVE実行ファイルがあるフォルダに移動し、そこにある `Input Devices` フォルダを開きます
 2. 中に `AtsEx` フォルダ (ショートカット) があるので、それも開きます  
   (`AtsEx` ショートカットがなければ、AtsEXの導入ができていない可能性があります)
-3. `Resources` フォルダの中に `Extensions` フォルダがあるので、そこに `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
+3. `1.0` フォルダの中に `Extensions` フォルダがあるので、そこに `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
 4. 貼り付けた `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` について、プロパティを開いて「ブロックの解除」を選択してください。  
    ブロック解除の詳細は、こちらのサイトをご覧ください -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
+
+ファイルを配置すると、Extensionsフォルダはこんな感じになっているかと思います。
+![Screenshot 2023-11-26 at 1 21 49](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff)
 
 ## 3. BVE起動
 
@@ -64,3 +67,10 @@ TRViSが起動すると、接続先の確認と、ファイルサイズの確認
 DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps`) のブロック解除をお願いします 🙇 
 こちらのサイトが参考になります→ https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
+### Resourcesフォルダの中のExtensionsフォルダに配置してもうまくいかない！
+
+申し訳ありません🙇🙇🙇  
+説明を間違えておりまして、11/26(日)の1時頃にこのページの説明も更新しました。
+
+正しくは、`Resources` フォルダではなく `1.0` フォルダの中の…になります。
+![Screenshot 2023-11-26 at 1 21 49](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff)
