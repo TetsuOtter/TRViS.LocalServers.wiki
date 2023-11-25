@@ -30,7 +30,7 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 英語版ですが、Windows 11だとこんな感じで表示されます。
 
-![Screenshot 2023-11-23 at 23 16 41](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/69519eed-ed9c-4424-bb87-c05428738350)
+<img width="909" alt="Screenshot 2023-11-23 at 23 16 41" src="https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/c8451a18-7805-453b-ac53-badc368972bc">
 
 こちらのポップアップ、よくわからない方は **「パブリックネットワーク」 と 「プライベートネットワーク」 の両方にチェックが入っている** ことを確認したうえで、「許可」ボタンをクリックしてください。
 この辺りの設定に詳しい方は、必要最小限で全然構いません。
@@ -41,7 +41,7 @@ TRViSで時刻表ファイルを読み込むため、接続用のQRコードを�
 
 BVEで右クリックメニューを表示し、その真ん中らへんにある「TRViS用QRコードを表示」ボタンをクリックしてください。
 
-![Screenshot 2023-11-25 at 3 00 40](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/458aaa63-d3de-4c0a-94c4-b15e2877ad26)
+![Screenshot 2023-11-25 at 3 00 40](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/b732fc50-4ca1-4ab4-a5c0-f8a9abcdbc35)
 
 クリックすると、画像右のようにブラウザが立ち上がり、接続用のQRコードが表示されます。
 
@@ -49,7 +49,7 @@ BVEで右クリックメニューを表示し、その真ん中らへんにあ�
 
 あらかじめTRViSをインストールした端末で、PCと同じネットワークに接続し、4の手順で表示したQRコードを読み取ります。
 
-![IMG_0025](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/cbf28579-bc6f-48c2-ab59-359bce991eb8)
+![IMG_0025](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/8d4f4283-6791-41ef-826b-8aad248616b3)
 
 このスクショはiOS12.5.7での表示ですが、こんな感じで「TRViSで開く」みたいな表示が出るので、それをタップします。
 
