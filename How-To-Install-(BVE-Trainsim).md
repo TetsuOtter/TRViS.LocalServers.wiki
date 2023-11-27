@@ -1,11 +1,14 @@
 # BVE Trainsim向けLocalServer インストール手順
 
-前提として、AtsEXがインストールされている必要があります。AtsEXのインストール手順は、AtsEXのホームページをご確認ください。
+前提として、AtsEXがインストールされている必要があります。
+
+AtsEXのインストール手順は、AtsEXのホームページをご確認ください。
 
 ## 1. ファイルダウンロード
 
 TRViS.LocalServers.BveTs のファイルをダウンロードします。
-本リポジトリのReleasesページより、`TRViS.LocalServers.BveTs.zip`、または `TRViS.LocalServers.BveTs.7z` をダウンロードしてください。
+
+本リポジトリのReleasesページより、`TRViS.LocalServers.BveTs.zip`、または `TRViS.LocalServers.BveTs.7z` をダウンロードしてください。  
 -> https://github.com/TetsuOtter/TRViS.LocalServers/releases/tag/bvets-v1.0.0
 
 ダウンロードしたら、適当な場所に中身を展開してください。
@@ -24,7 +27,8 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
   (`AtsEx` ショートカットがなければ、AtsEXの導入ができていない可能性があります)
 3. `1.0` フォルダの中に `Extensions` フォルダがあるので、その `Extensions` フォルダの中に `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
 4. 貼り付けた `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` について、プロパティを開いて「ブロックの解除」を選択してください。  
-   ブロック解除の詳細は、こちらのサイトをご覧ください -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
+   ブロック解除の詳細は、こちらのサイトをご覧ください  
+   -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
 ファイルを配置すると、Extensionsフォルダはこんな感じになっているかと思います。
 ![Screenshot 2023-11-26 at 1 21 49](./images/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff.png)
@@ -37,7 +41,11 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 ![Screenshot 2023-11-23 at 23 16 41](./images/c8451a18-7805-453b-ac53-badc368972bc.png)
 
-こちらのポップアップ、よくわからない方は **「パブリックネットワーク」 と 「プライベートネットワーク」 の両方にチェックが入っている** ことを確認したうえで、「許可」ボタンをクリックしてください。
+こちらのポップアップ、よくわからない方は  
+  
+**「パブリックネットワーク」 と 「プライベートネットワーク」 の両方にチェックが入っている**  
+  
+ことを確認したうえで、「許可」ボタンをクリックしてください。
 この辺りの設定に詳しい方は、必要最小限で全然構いません。
 
 ## 4. 接続用QRコード表示
@@ -64,8 +72,10 @@ TRViSが起動すると、接続先の確認と、ファイルサイズの確認
 
 ### ファイルまたはアセンブリ...依存関係の1つを読み込めませんでした。操作はサポートされません...
 
-DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps`) のブロック解除をお願いします 🙇 
-こちらのサイトが参考になります→ https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
+DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps`) のブロック解除をお願いします🙇
+
+こちらのサイトが参考になります  
+→ https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
 ### Resourcesフォルダの中のExtensionsフォルダに配置してもうまくいかない！
 
@@ -87,7 +97,7 @@ DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.Bve
 時刻表データの自動転送ができない環境では、以下の手順にて手動でデータを転送できます。
 
 1. QRコードの直下に表示されているリンクにアクセスする  
-   (http:// 192.168.***.***:58600/timetable.json みたいなリンクです)
+   (`http://192.168.***.***:58600/timetable.json` みたいなリンクです)
 2. 表示されたJSONファイルをダウンロードする  
    ファイル名は何でも構いませんが、わかりやすいファイル名にすることをおすすめします。
 3. DLしたJSONをTRViSが入った端末に転送する  
