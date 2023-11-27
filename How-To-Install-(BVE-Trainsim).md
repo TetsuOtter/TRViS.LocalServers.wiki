@@ -27,7 +27,7 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
    ブロック解除の詳細は、こちらのサイトをご覧ください -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
 ファイルを配置すると、Extensionsフォルダはこんな感じになっているかと思います。
-![Screenshot 2023-11-26 at 1 21 49](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff)
+![Screenshot 2023-11-26 at 1 21 49](./images/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff.png)
 
 ## 3. BVE起動
 
@@ -35,7 +35,7 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 英語版ですが、Windows 11だとこんな感じで表示されます。
 
-<img width="909" alt="Screenshot 2023-11-23 at 23 16 41" src="https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/c8451a18-7805-453b-ac53-badc368972bc">
+![Screenshot 2023-11-23 at 23 16 41](./images/c8451a18-7805-453b-ac53-badc368972bc.png)
 
 こちらのポップアップ、よくわからない方は **「パブリックネットワーク」 と 「プライベートネットワーク」 の両方にチェックが入っている** ことを確認したうえで、「許可」ボタンをクリックしてください。
 この辺りの設定に詳しい方は、必要最小限で全然構いません。
@@ -46,7 +46,7 @@ TRViSで時刻表ファイルを読み込むため、接続用のQRコードを�
 
 BVEで右クリックメニューを表示し、その真ん中らへんにある「TRViS用QRコードを表示」ボタンをクリックしてください。
 
-![Screenshot 2023-11-25 at 3 00 40](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/b732fc50-4ca1-4ab4-a5c0-f8a9abcdbc35)
+![Screenshot 2023-11-25 at 3 00 40](./images/b732fc50-4ca1-4ab4-a5c0-f8a9abcdbc35.png)
 
 クリックすると、画像右のようにブラウザが立ち上がり、接続用のQRコードが表示されます。
 
@@ -54,7 +54,7 @@ BVEで右クリックメニューを表示し、その真ん中らへんにあ�
 
 あらかじめTRViSをインストールした端末で、PCと同じネットワークに接続し、4の手順で表示したQRコードを読み取ります。
 
-![IMG_0025](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/8d4f4283-6791-41ef-826b-8aad248616b3)
+![IMG_0025](./images/8d4f4283-6791-41ef-826b-8aad248616b3.jpeg)
 
 このスクショはiOS12.5.7での表示ですが、こんな感じで「TRViSで開く」みたいな表示が出るので、それをタップします。
 
@@ -73,7 +73,7 @@ DLしたファイル (`TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.Bve
 説明を間違えておりまして、11/26(日)の1時頃にこのページの説明も更新しました。
 
 正しくは、`Resources` フォルダではなく `1.0` フォルダの中の…になります。
-![Screenshot 2023-11-26 at 1 21 49](https://github.com/TetsuOtter/TRViS.LocalServers/assets/31824852/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff)
+![Screenshot 2023-11-26 at 1 21 49](./images/f0509da6-f4a9-4264-9884-7b5ea3aaa4ff.png)
 
 ### PCと接続がうまくいかない…
 
