@@ -11,7 +11,10 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 本リポジトリのReleasesページより、`TRViS.LocalServers.BveTs.zip`、または `TRViS.LocalServers.BveTs.7z` をダウンロードしてください。  
 -> https://github.com/TetsuOtter/TRViS.LocalServers/releases/tag/bvets-v1.0.0
 
-ダウンロードしたら、適当な場所に中身を展開してください。
+ダウンロードしたら、**ブロックの解除をしてから** 適当な場所に中身を展開してください。
+> [!TIP]
+> ブロック解除の詳細は、こちらのサイトをご覧ください  
+> -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
 
 - README.md
 - LICENSE
@@ -22,13 +25,9 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 ## 2. AtsEXの拡張機能として導入
 
-1. BVE実行ファイルがあるフォルダに移動し、そこにある `Input Devices` フォルダを開きます
-2. 中に `AtsEx` フォルダ (ショートカット) があるので、それも開きます  
-  (`AtsEx` ショートカットがなければ、AtsEXの導入ができていない可能性があります)
-3. `1.0` フォルダの中に `Extensions` フォルダがあるので、その `Extensions` フォルダの中に `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
-4. 貼り付けた `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` について、プロパティを開いて「ブロックの解除」を選択してください。  
-   ブロック解除の詳細は、こちらのサイトをご覧ください  
-   -> https://atmarkit.itmedia.co.jp/ait/articles/1603/11/news050.html
+1. `C:\Users\Public\Documents\AtsEx\1.0\Extensions` フォルダを開きます
+2. この `Extensions` フォルダの中に `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
+3. (念のため) 貼り付けた `TRViS.LocalServers.BveTs.dll` について、プロパティを開いて「ブロックの解除」が表示されていたら、それを押して下さい   
 
 ちなみに、「ブロック解除」は表示されない場合もあるみたいです。depsの中のDLLも見てそれでもブロック解除が見当たらなければ、たぶん解除が不要なパターンです。  
 もし「操作はサポートされません」ってエラーが出たら、そこに書かれたファイルを改めて確認してみて下さい。
