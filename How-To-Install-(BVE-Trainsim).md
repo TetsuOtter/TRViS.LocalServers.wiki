@@ -9,7 +9,7 @@ AtsEXのインストール手順は、AtsEXのホームページをご確認く�
 TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 本リポジトリのReleasesページより、`TRViS.LocalServers.BveTs.zip`、または `TRViS.LocalServers.BveTs.7z` をダウンロードしてください。  
--> https://github.com/TetsuOtter/TRViS.LocalServers/releases/tag/bvets-v1.0.0
+-> https://github.com/TetsuOtter/TRViS.LocalServers/releases
 
 ダウンロードしたら、**ブロックの解除をしてから** 適当な場所に中身を展開してください。
 > [!TIP]
