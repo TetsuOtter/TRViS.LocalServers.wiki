@@ -28,9 +28,9 @@ TRViS.LocalServers.TrainCrew のファイルをダウンロードします。
 - README.md
 - LICENSE
 - TRViS.LocalServers.TrainCrew.exe
-- TRViS.LocalServers.TrainCrew.deps
+- ほか、dllなど
 
-以上4つのファイル・フォルダが入っていると思います。
+以上のファイルが入っていると思います。
 
 ## 2. プログラム実行
 
