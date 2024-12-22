@@ -1,8 +1,8 @@
 # BVE Trainsim向けLocalServer インストール手順
 
-前提として、AtsEXがインストールされている必要があります。
+前提として、BveEXがインストールされている必要があります。
 
-AtsEXのインストール手順は、AtsEXのホームページをご確認ください。
+BveEXのインストール手順は、BveEXのホームページをご確認ください。
 
 ## 1. ファイルダウンロード
 
@@ -23,9 +23,9 @@ TRViS.LocalServers.BveTs のファイルをダウンロードします。
 
 以上4つのファイル・フォルダが入っていると思います。
 
-## 2. AtsEXの拡張機能として導入
+## 2. BveEXの拡張機能として導入
 
-1. `C:\Users\Public\Documents\AtsEx\1.0\Extensions` フォルダを開きます
+1. `C:\Users\Public\Documents\BveEx\2.0\Extensions` フォルダを開きます
 2. この `Extensions` フォルダの中に `TRViS.LocalServers.BveTs.dll` と `TRViS.LocalServers.BveTs.deps` を貼り付けます
 3. (念のため) 貼り付けた `TRViS.LocalServers.BveTs.dll` について、プロパティを開いて「ブロックの解除」が表示されていたら、それを押して下さい   
 
